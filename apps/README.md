@@ -30,3 +30,11 @@ flowchart LR
 - Self-contained: React is bundled inline, no CDN or npm required
 - Single file: Everything (HTML, CSS, JS) in one `.html` file
 - Offline-capable: Works without an internet connection
+
+## index.html and hosting
+
+`index.html` is the home page that lists the four tools. It carries the same notice and one-time acknowledgment as the tools, so a person who has accepted it once is not asked again on the same site.
+
+`vercel.json` at the repo root serves this folder as a static site: no build step, clean addresses (`/runway-calculator`), and security headers. The headers allow only what the tools use. Scripts and styles must be inside the page, no page may load anything from another site, and no other site may show these pages in a frame.
+
+To preview the folder on your computer, open `index.html` in a browser. The links between pages work from the file system too.

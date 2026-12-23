@@ -19,6 +19,8 @@ flowchart LR
 - `README.md` — `Interactive Apps` branch in the architecture diagram and a new `Interactive Tools` row in the capabilities table linking the 4 HTML apps
 - `GETTING_STARTED.md` — `Interactive Tools` section documenting the 4 browser apps
 - `MANIFEST.json` — `evals: 80` and `apps: 4` fields for machine-readable inventory
+- `apps/index.html` — a home page that lists the four tools, with the same notice and one-time acknowledgment
+- `vercel.json` — serves `apps/` as a static site with clean addresses and security headers, ready for a Vercel project (none is created yet)
 
 ### Changed
 - `README.md` — repository-structure diagram now shows all 12 reference directories (added `advisor`, `decisions`, `integrations`) and lists Missouri, California, and Texas as reference state deployments
@@ -26,6 +28,7 @@ flowchart LR
 - `CONTRIBUTING.md` — Code of Conduct section now links to the standalone file
 
 ### Fixed
+- `README.md` — links to the Access To hub now point to dougdevitre.org instead of the old GitHub address
 - `SKILL.md` — new Distress Check before every mode: if a founder mentions hopelessness, self-harm, suicide or "can't go on", coaching pauses and the reply gives 911 (danger now) and 988 (call or text); RECOVERY, Failure Interrupt and Overwhelm now point to it. Same pause added to `/recover` and to Burnout Level 4 in `resilience.md`
 - `SKILL.md` — Start Protocol opener now comes after the disclaimer notice
 - `SKILL.md` — file tree lists only files shipped in the skill zip (dropped README, CONTRIBUTING, CHANGELOG and evals; added DISCLAIMER.md)
