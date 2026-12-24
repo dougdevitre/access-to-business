@@ -54,7 +54,7 @@ Access to Business is a Claude AI skill that acts as a hands-on startup coach. I
 - **21 playbooks** — 11 core + 10 specialized, with 8 advanced companions (progressive disclosure)
 - **100+ copy-paste templates** across 11 categories
 - **36 slash commands** across 3 groups (session / binder / ops)
-- **4 interactive browser apps** — intake assessment, pitch timer, runway calculator, unit economics
+- **4 interactive browser apps** — intake assessment, pitch timer, runway calculator, unit economics ([use them online](https://business.dougdevitre.org))
 - **80 eval test cases** covering skill routing and triggering
 - **12 reference directories** loaded on demand, not all at once
 - **3 state deployments shipped** — Missouri, California, Texas (and a deployment guide for yours)
@@ -171,7 +171,7 @@ graph TD
 | **Sales & GTM** | Cold outreach, ICP builder, objection handling, pipeline management |
 | **Legal & Compliance** | Entity formation guides, contract templates, HIPAA/SOC2/GDPR frameworks |
 | **Templates** | 100+ copy-paste-ready templates across 11 categories |
-| **Interactive Tools** | 4 self-contained browser apps: [intake](apps/intake-app.html), [pitch timer](apps/pitch-timer.html), [runway calculator](apps/runway-calculator.html), [unit economics](apps/unit-economics-calculator.html) |
+| **Interactive Tools** | 4 self-contained browser apps, online at [business.dougdevitre.org](https://business.dougdevitre.org): [intake](apps/intake-app.html), [pitch timer](apps/pitch-timer.html), [runway calculator](apps/runway-calculator.html), [unit economics](apps/unit-economics-calculator.html) |
 | **Regional Ecosystems** | State-specific accelerators, grants, legal resources, formation guides |
 
 ## Quick Start
