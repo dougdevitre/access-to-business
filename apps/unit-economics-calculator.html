@@ -159,6 +159,10 @@
     outline-offset: 2px;
     border-radius: 2px;
   }
+  /* Link back to the list of tools */
+  .atd-home { max-width: 640px; margin: -8px auto 8px; text-align: left; }
+  .atd-home a { display: inline-flex; align-items: center; gap: 0.35em; min-height: 44px; color: #c7c8ff; font-size: 0.92rem; font-weight: 700; text-underline-offset: 0.15em; }
+  .atd-home a:focus-visible { outline: 2px solid #c7c8ff; outline-offset: 2px; border-radius: 2px; }
   .atd-ack {
     width: min(36rem, calc(100vw - 32px));
     max-height: calc(100vh - 32px);
@@ -205,6 +209,7 @@
 <aside class="atd-notice" aria-label="Disclaimer">
   <p>Educational information only. Access to Business is not legal, medical, mental health, financial or safety advice, and using it creates no professional relationship. In danger now? Call <a class="atd-tel" href="tel:911">911</a>. For crisis support, call or text <a class="atd-tel" href="tel:988">988</a>. Confirm anything important with the official source or a licensed professional. <a class="atd-more" href="https://github.com/dougdevitre/access-to-business/blob/main/DISCLAIMER.md">Read the full disclaimer</a></p>
 </aside>
+<nav class="atd-home" aria-label="Site"><a href="index.html"><span aria-hidden="true">&larr;</span>All tools</a></nav>
 <main class="container">
   <h1>Unit Economics Calculator</h1>
   <p class="subtitle">Understand your per-customer profitability</p>
