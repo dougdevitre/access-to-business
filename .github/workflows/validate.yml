@@ -352,10 +352,27 @@ jobs:
               "no click-only data-stage/priority/time choices": not re.search(r"data-(stage|priority|time)=", html),
               "copied text uses the time label": copy_fn is not None and "TIME_OPTIONS" in copy_fn
                   and not re.search(r"\+\s*data\.time\b", copy_fn),
+              # A hovered or chosen option has a pale blue fill (#eff6ff). The grey description
+              # text is 4.4:1 on it, so both states switch it to #475569 (7.0:1).
+              "option descriptions stay readable when hovered or chosen": any(
+                  ".option-btn:hover .stage-desc" in sel and ".option-btn.selected .stage-desc" in sel
+                  and re.search(r"color\s*:\s*#475569", decls) for sel, decls in css_rules(html)),
           }
           for name, ok in checks.items():
               if not ok:
                   errors.append(f"{f}: failed: {name}")
+
+          # The pitch timer's 30-second beep has the same cue in words, for anyone who cannot
+          # hear it or has audio alerts turned off.
+          f = "apps/pitch-timer.html"
+          html = open(f, encoding="utf-8").read()
+          tick_fn = body(html, "tick")
+          if tick_fn is None or "beep(" not in tick_fn:
+              errors.append(f"{f}: tick() with its beeps was not found")
+          elif not re.search(r"remaining\s*<=\s*30[^;]*statusText[^;]*textContent\s*=\s*'Last 30 seconds'", tick_fn):
+              errors.append(f"{f}: the 30-second beep has no written cue in the status text")
+          if not re.search(r'id="statusText"[^>]*role="status"', html):
+              errors.append(f"{f}: the status text is not announced (needs role=\"status\")")
 
           if errors:
               print("ERROR: Phone and keyboard checks failed:")

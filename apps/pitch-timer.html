@@ -468,6 +468,8 @@ function tick() {
   updateCurrentSection();
 
   if (remaining === 30 && !beeped30) { beep(660, 0.3); beeped30 = true; }
+  // The 30-second cue in words as well, for anyone who cannot hear the beep or has it turned off.
+  if (remaining <= 30 && remaining > 0 && totalSeconds > 30) document.getElementById('statusText').textContent = 'Last 30 seconds';
   if (remaining === 0 && !beeped0) { beep(880, 0.5); setTimeout(function() { beep(880, 0.5); }, 600); beeped0 = true; }
 
   var fraction = totalSeconds > 0 ? remaining / totalSeconds : 1;
