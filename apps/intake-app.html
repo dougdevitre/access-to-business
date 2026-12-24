@@ -61,7 +61,8 @@
   .option-btn.stage-btn { text-align: left; display: flex; align-items: center; gap: 10px; padding-right: 28px; }
   .option-btn.stage-btn .stage-icon { font-size: 1.3rem; }
   .option-btn.stage-btn .stage-desc { font-weight: 400; color: var(--text-muted); }
-  .option-btn.selected .stage-desc { color: #475569; }
+  /* The pale blue fill of a hovered or chosen option needs darker text: #64748b is 4.4:1 on it, #475569 is 7.0:1. */
+  .option-btn:hover .stage-desc, .option-btn.selected .stage-desc { color: #475569; }
   .btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 20px; border: none; border-radius: 8px; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.2s; }
   .btn-primary { background: var(--primary); color: white; }
   .btn-primary:hover { background: var(--primary-hover); }
