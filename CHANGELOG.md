@@ -20,7 +20,10 @@ flowchart LR
 - `GETTING_STARTED.md` — `Interactive Tools` section documenting the 4 browser apps
 - `MANIFEST.json` — `evals: 80` and `apps: 4` fields for machine-readable inventory
 - `apps/index.html` — a home page that lists the four tools, with the same notice and one-time acknowledgment
-- `vercel.json` — serves `apps/` as a static site with clean addresses and security headers, ready for a Vercel project (none is created yet)
+- `vercel.json` — serves `apps/` as a static site with clean addresses and security headers. The site is online at <https://business.dougdevitre.org> (since 2026-12-24)
+- `apps/index.html` — links to the Access To hub: the install link opens the hub's Business page, and a "Part of Access To" line links to the hub and to the source
+- `apps/*.html` — each tool has an "All tools" link back to the list of tools
+- `README.md`, `GETTING_STARTED.md`, `apps/README.md` — name the address where the tools are online
 
 ### Changed
 - `README.md` — repository-structure diagram now shows all 12 reference directories (added `advisor`, `decisions`, `integrations`) and lists Missouri, California, and Texas as reference state deployments

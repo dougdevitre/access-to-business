@@ -104,7 +104,7 @@ The skill adapts to your stage:
 
 ## Interactive Tools
 
-Four self-contained browser apps ship alongside the skill. Open the HTML file in a browser — no install, no account.
+Four self-contained browser apps ship alongside the skill. Use them online at [business.dougdevitre.org](https://business.dougdevitre.org), or open the HTML file in a browser — no install, no account.
 
 | App | Purpose |
 |---|---|

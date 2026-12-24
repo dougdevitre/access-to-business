@@ -33,7 +33,9 @@ flowchart LR
 
 ## index.html and hosting
 
-`index.html` is the home page that lists the four tools. It carries the same notice and one-time acknowledgment as the tools, so a person who has accepted it once is not asked again on the same site.
+`index.html` is the home page that lists the four tools. It carries the same notice and one-time acknowledgment as the tools, so a person who has accepted it once is not asked again on the same site. Each tool has an "All tools" link back to it. The home page links to the [Access To hub](https://dougdevitre.org/), where the skill's install steps are.
+
+The site is online at <https://business.dougdevitre.org>.
 
 `vercel.json` at the repo root serves this folder as a static site: no build step, clean addresses (`/runway-calculator`), and security headers. The headers allow only what the tools use. Scripts and styles must be inside the page, no page may load anything from another site, and no other site may show these pages in a frame.
 
