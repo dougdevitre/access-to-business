@@ -124,6 +124,12 @@
   .atd-home { max-width: 640px; margin: 0 auto; padding: 8px 16px 0; text-align: left; }
   .atd-home a { display: inline-flex; align-items: center; gap: 0.35em; min-height: 44px; color: #1d4ed8; font-size: 0.92rem; font-weight: 700; text-underline-offset: 0.15em; }
   .atd-home a:focus-visible { outline: 2px solid #1d4ed8; outline-offset: 2px; border-radius: 2px; }
+  .atd-support { max-width: 640px; margin: 8px auto 24px; padding: 12px 16px 0; border-top: 1px solid #e2e8f0; color: #475569; font-size: 0.92rem; line-height: 1.6; text-align: left; }
+  .atd-pair { white-space: nowrap; }
+  .atd-support a { display: inline-block; padding: 10px 0; color: #1d4ed8; font-weight: 700; text-underline-offset: 0.15em; }
+  .atd-support a:focus-visible { outline: 2px solid #1d4ed8; outline-offset: 2px; border-radius: 2px; }
+  .atd-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  @media print { .atd-support { display: none; } }
   .atd-ack {
     width: min(36rem, calc(100vw - 32px));
     max-height: calc(100vh - 32px);
@@ -188,6 +194,9 @@
     <div id="next-container"></div>
   </div>
 </main>
+<footer class="atd-support">
+  <p>This site is free, and you never have to pay to use it. If you&rsquo;d like to support its development: <span class="atd-pair"><a href="https://venmo.com/u/dougdevitre" target="_blank" rel="noopener noreferrer">Venmo<span class="atd-sr"> (opens in a new tab)</span></a> or <a href="https://cash.app/$DougDevitre" target="_blank" rel="noopener noreferrer">Cash App<span class="atd-sr"> (opens in a new tab)</span></a>.</span></p>
+</footer>
 
 <script>
 (function() {
