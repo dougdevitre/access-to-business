@@ -84,6 +84,7 @@
   .command { background: var(--bg); padding: 4px 10px; border-radius: 6px; font-family: monospace; font-size: 0.8rem; color: var(--primary); }
   .copy-block { background: #f1f5f9; border: 1px solid var(--border); border-radius: 8px; padding: 12px; font-family: monospace; font-size: 0.8rem; white-space: pre-wrap; overflow-wrap: anywhere; margin-top: 8px; }
   .copy-btn { margin-top: 8px; min-width: 88px; justify-content: center; }
+  .copy-help { display: block; margin-top: 8px; font-size: 0.85rem; color: var(--text); }
   .hidden { display: none; }
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
   .step-title:focus { outline: none; }
@@ -334,12 +335,29 @@
         '<span class="sr-only" role="status" id="copy-status"></span></div>';
 
       document.getElementById("copy-btn").addEventListener("click", function() {
-        if (navigator.clipboard) {
-          navigator.clipboard.writeText(copyText);
-          this.textContent = "Copied!";
-          document.getElementById("copy-status").textContent = "Copied to clipboard";
-          var btn = this;
+        var btn = this;
+        var status = document.getElementById("copy-status");
+        // A browser can refuse to copy, or have no clipboard at all, as inside some apps.
+        // Say "Copied" only when it worked. If not, select the text so it can be copied by hand.
+        function copied() {
+          btn.textContent = "Copied!";
+          status.className = "sr-only";
+          status.textContent = "Copied to clipboard";
           setTimeout(function() { btn.textContent = "Copy"; }, 1500);
+        }
+        function notCopied() {
+          status.className = "copy-help";
+          status.textContent = "Your browser did not copy this. The text above is selected. Copy it by hand: press and hold it on a phone, or press Ctrl+C (Command+C on a Mac).";
+          var range = document.createRange();
+          range.selectNodeContents(document.getElementById("copy-text"));
+          var selection = window.getSelection();
+          selection.removeAllRanges();
+          selection.addRange(range);
+        }
+        try {
+          navigator.clipboard.writeText(copyText).then(copied, notCopied);
+        } catch (e) {
+          notCopied();
         }
       });
     }
