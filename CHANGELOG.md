@@ -31,6 +31,7 @@ flowchart LR
 - `CONTRIBUTING.md` — Code of Conduct section now links to the standalone file
 
 ### Fixed
+- `apps/intake-app.html` — the Copy button says "Copied!" only when the copy worked. If the browser refuses, the text is selected and a line explains how to copy it by hand
 - `README.md` — links to the Access To hub now point to dougdevitre.org instead of the old GitHub address
 - `SKILL.md` — new Distress Check before every mode: if a founder mentions hopelessness, self-harm, suicide or "can't go on", coaching pauses and the reply gives 911 (danger now) and 988 (call or text); RECOVERY, Failure Interrupt and Overwhelm now point to it. Same pause added to `/recover` and to Burnout Level 4 in `resilience.md`
 - `SKILL.md` — Start Protocol opener now comes after the disclaimer notice
