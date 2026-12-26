@@ -79,6 +79,12 @@
     outline-offset: 2px;
     border-radius: 2px;
   }
+  .atd-support { max-width: 640px; margin: 28px auto 0; padding-top: 12px; border-top: 1px solid #2a2d3a; color: #c0c3ce; font-size: 0.92rem; line-height: 1.6; text-align: left; }
+  .atd-pair { white-space: nowrap; }
+  .atd-support a { display: inline-block; padding: 10px 0; color: #c7c8ff; font-weight: 700; text-underline-offset: 0.15em; }
+  .atd-support a:focus-visible { outline: 2px solid #c7c8ff; outline-offset: 2px; border-radius: 2px; }
+  .atd-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  @media print { .atd-support { display: none; } }
   .atd-ack {
     width: min(36rem, calc(100vw - 32px));
     max-height: calc(100vh - 32px);
@@ -151,6 +157,9 @@
   <p class="more">These tools go with Access to Business, a free skill for Claude that coaches founders step by step. <a href="https://dougdevitre.org/business.html">See how to install the skill</a></p>
   <p class="more">Part of <a href="https://dougdevitre.org/">Access To</a>, open-source tools for the access gaps that matter most. <a href="https://github.com/dougdevitre/access-to-business">See the source on GitHub</a></p>
 </main>
+<footer class="atd-support">
+  <p>This site is free, and you never have to pay to use it. If you&rsquo;d like to support its development: <span class="atd-pair"><a href="https://venmo.com/u/dougdevitre" target="_blank" rel="noopener noreferrer">Venmo<span class="atd-sr"> (opens in a new tab)</span></a> or <a href="https://cash.app/$DougDevitre" target="_blank" rel="noopener noreferrer">Cash App<span class="atd-sr"> (opens in a new tab)</span></a>.</span></p>
+</footer>
 
 <dialog class="atd-ack" id="atd-ack" aria-labelledby="atd-ack-title" aria-describedby="atd-ack-body">
   <h2 id="atd-ack-title" tabindex="-1">Before you use this tool</h2>

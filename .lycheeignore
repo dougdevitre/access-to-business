@@ -6,3 +6,8 @@
 # GitHub Discussions, but Discussions are turned off for this repository, so the
 # page is a 404. Either turn Discussions on or change the README line.
 ^https://github\.com/dougdevitre/access-to-business/discussions$
+
+# Venmo support link at the foot of every page in apps/. It opens Doug's profile
+# in a browser, but Venmo answers automated checkers with 404, so lychee cannot
+# check it. If it ever breaks, check it by hand in a browser.
+^https://venmo\.com/u/dougdevitre$
