@@ -14,7 +14,7 @@ flowchart LR
 
 **Disclaimer:** Tax deadlines change. Verify all dates with your CPA and at irs.gov and dor.mo.gov each year. Missing tax deadlines results in penalties and interest.
 
-*Last verified: 2026-10-20 (1099 threshold, Missouri SOS fees, Delaware franchise tax, Section 179, bonus depreciation, Missouri R&D credit).*
+*Last verified: 2026-12-27 (1099 threshold) and 2026-10-20 (Missouri SOS fees, Delaware franchise tax, Section 179, bonus depreciation, Missouri R&D credit).*
 
 ---
 
@@ -46,7 +46,7 @@ flowchart LR
 
 ### January
 - **Jan 31:** W-2s to employees; W-3 to SSA
-- **Jan 31:** 1099-NECs to contractors (≥ $2,000 paid for 2026 payments; ≥ $600 through 2025); file with IRS
+- **Jan 31:** 1099-NECs to contractors (≥ $2,000 paid for 2026 payments; ≥ $2,100 for 2027 payments, which are reported in January 2028; ≥ $600 through 2025); file with IRS
 - **Jan 31:** Employer's Annual Federal Unemployment Tax (Form 940)
 - **Jan 31:** Missouri Annual Reconciliation of Income Taxes Withheld (MO-W3)
 
@@ -113,7 +113,7 @@ flowchart LR
 | **941** | Quarterly payroll tax return | Any employer |
 | **940** | Annual federal unemployment tax | Any employer |
 | **W-2** | Employee wages and withholding | For each W-2 employee |
-| **1099-NEC** | Non-employee compensation | For each contractor paid ≥ $2,000 (2026 payments; $600 through 2025) |
+| **1099-NEC** | Non-employee compensation | For each contractor paid ≥ $2,000 (2026 payments; $2,100 for 2027 payments; $600 through 2025) |
 | **83(b) Election** | Restricted stock tax election | Founders with vesting (file within 30 days) |
 | **MO-1120** | Missouri corporate income tax | Missouri C-Corps and foreign corps with MO income |
 | **MO-1040** | Missouri individual income tax | Missouri residents |
