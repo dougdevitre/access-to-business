@@ -82,16 +82,17 @@
       ]
     },
     {
-      "id": "form-1099-threshold-2026",
-      "claim": "The Form 1099 information-return threshold is $2,000 for payments made after December 31, 2025 ($600 before), indexed for inflation for calendar years after 2026 (26 USC 6041(a), (h), as amended by P.L. 119-21 §70433)",
-      "value": "$2,000 paid for 2026 payments; ≥ $600 through 2025",
+      "id": "form-1099-threshold",
+      "claim": "The Form 1099-NEC reporting threshold is $2,000 for payments made in 2026 and $2,100 for payments made in 2027 ($600 through 2025). Rev. Proc. 2026-35 section 3.52 sets the 2027 amount for 26 USC 6041(a), and 6041A(a) uses the same amount for contractor pay. The IRS adjusts it each year and publishes the next amount in the fall",
+      "value": "$2,000 paid for 2026 payments; ≥ $2,100 for 2027 payments; ≥ $600 through 2025",
       "match": [
         "$2,000 paid for 2026 payments",
+        "$2,100 for 2027 payments",
         "$600 through 2025"
       ],
-      "source": "https://www.law.cornell.edu/uscode/text/26/6041-",
-      "verified_on": "2026-10-23",
-      "recheck_on": "2027-01-01",
+      "source": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+      "verified_on": "2026-12-27",
+      "recheck_on": "2027-12-15",
       "files": [
         "references/accounting/tax-calendar.md"
       ]
